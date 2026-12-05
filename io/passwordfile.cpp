@@ -686,7 +686,8 @@ void PasswordFile::clear()
 /*!
  * \brief Writes the current root entry to a plain text file. No encryption is used.
  * \param targetPath Specifies the path of the text file.
- * \throws Throws std::ios_base::failure when an IO error occurs and std::runtime_error when no root entry is present.
+ * \throws Throws std::ios_base::failure when an IO error occurs.
+ * \throws Throws std::runtime_error when no root entry is present.
  */
 void PasswordFile::exportToTextfile(const string &targetPath) const
 {
